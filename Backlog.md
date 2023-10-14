@@ -1,1 +1,17 @@
-Backlog
+| Id   | Nombre                                      | Descripción                                                              |
+| ---- | ------------------------------------------- | ------------------------------------------------------------------------ |
+| HUO1 | Consultar catálogo de álbumes               | Como usuario visitante, quiero navegar el catálogo de álbumes para escoger los que más me interesan. |
+| HUO2 | Consultar la información detallada de un álbum | Como usuario visitante, quiero ver el detalle de un álbum para ampliar la información sobre él. |
+| HUO3 | Consultar el listado de artistas             | Como usuario visitante, quiero ver el listado de artistas para escoger los que más me interesan. |
+| HUO4 | Consultar la información detallada de un artista | Como usuario visitante, quiero ver el detalle de un artista para ampliar la información sobre él. |
+| HUO5 | Consultar listado de coleccionistas          | Como usuario visitante, quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |
+| HUO6 | Consultar la información detallada de coleccionista | Como usuario visitante, quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
+| HUO7 | Crear un álbum                               | Como coleccionista, quiero agregar un álbum al listado. |
+| HUO8 | Asociar tracks con un álbum                 | Como coleccionista, quiero agregar tracks a un álbum para actualizar el catálogo. |
+| HUO9 | Comentar un álbum                            | Como coleccionista, quiero comentar un álbum para dar a conocer mi opinión. |
+| HUO10| Agregar artistas favoritos                   | Como coleccionista, quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales. |
+| HUO11| Agregar álbum a coleccionista               | Como coleccionista, quiero agregar un álbum para poder venderlo o intercambiarlo. |
+| HUO12| Agregar músicos a una banda                 | Como coleccionista, quiero agregar músicos a una banda para actualizar su información. |
+| HUO13| Crear premios                               | Como coleccionista, quiero crear nuevos premios para poder asociarlos a los artistas. |
+| HUO14| Agregar un premio a un artista              | Como coleccionista, quiero agregar un premio a un artista para actualizar su información. |
+| HUO15| Agregar un álbum a un artista               | Como coleccionista, quiero agregar un álbum a un artista para actualizar su información. |
