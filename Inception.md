@@ -10,3 +10,8 @@
 | HUO6 | Consultar la información detallada de coleccionista | Como usuario visitante, quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
 | HUO7 | Crear un álbum                               | Como coleccionista, quiero agregar un álbum al listado. |
 | HUO8 | Asociar tracks con un álbum                 | Como coleccionista, quiero agregar tracks a un álbum para actualizar el catálogo. |
+
+
+## Diseño UI
+
+Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1](https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1)
