@@ -2,14 +2,14 @@
 
 | Id   | Nombre                                      | Descripción                                                              | PHU  |
 | ---- | ------------------------------------------- | ------------------------------------------------------------------------ | ---- |
-| HUO1 | Consultar catálogo de álbumes               | Como usuario visitante, quiero navegar el catálogo de álbumes para escoger los que más me interesan. |      |
-| HUO2 | Consultar la información detallada de un álbum | Como usuario visitante, quiero ver el detalle de un álbum para ampliar la información sobre él. |      |
-| HUO3 | Consultar el listado de artistas             | Como usuario visitante, quiero ver el listado de artistas para escoger los que más me interesan. |      |
-| HUO4 | Consultar la información detallada de un artista | Como usuario visitante, quiero ver el detalle de un artista para ampliar la información sobre él. |      |
-| [HUO5](HU05) | Consultar listado de coleccionistas          | Como usuario visitante, quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |      |
-| [HUO6](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante, quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |      |
-| HUO7 | Crear un álbum                               | Como coleccionista, quiero agregar un álbum al listado. |      |
-| HUO8 | Asociar tracks con un álbum                 | Como coleccionista, quiero agregar tracks a un álbum para actualizar el catálogo. |      |
+| HUO1 | Consultar catálogo de álbumes               | Como usuario visitante, quiero navegar el catálogo de álbumes para escoger los que más me interesan. |   3   |
+| HUO2 | Consultar la información detallada de un álbum | Como usuario visitante, quiero ver el detalle de un álbum para ampliar la información sobre él. |   5   |
+| HUO3 | Consultar el listado de artistas             | Como usuario visitante, quiero ver el listado de artistas para escoger los que más me interesan. |   3   |
+| HUO4 | Consultar la información detallada de un artista | Como usuario visitante, quiero ver el detalle de un artista para ampliar la información sobre él. |    5  |
+| [HUO5](HU05) | Consultar listado de coleccionistas          | Como usuario visitante, quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |  3    |
+| [HUO6](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante, quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |   5   |
+| HUO7 | Crear un álbum                               | Como coleccionista, quiero agregar un álbum al listado. |   3   |
+| HUO8 | Asociar tracks con un álbum                 | Como coleccionista, quiero agregar tracks a un álbum para actualizar el catálogo. |  5    |
 | HUO9 | Comentar un álbum                            | Como coleccionista, quiero comentar un álbum para dar a conocer mi opinión. |      |
 | HUO10| Agregar artistas favoritos                   | Como coleccionista, quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales. |      |
 | HUO11| Agregar álbum a coleccionista               | Como coleccionista, quiero agregar un álbum para poder venderlo o intercambiarlo. |      |
