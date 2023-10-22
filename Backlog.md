@@ -1,3 +1,5 @@
+**Las tareas para cada HU estan en el detalle de cada HU, para acceder al detalle presionar sobre el ID de la HU**
+
 | Id   | Nombre                                      | Descripción                                                              | PHU  |
 | ---- | ------------------------------------------- | ------------------------------------------------------------------------ | ---- |
 | HUO1 | Consultar catálogo de álbumes               | Como usuario visitante, quiero navegar el catálogo de álbumes para escoger los que más me interesan. |      |
