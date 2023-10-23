@@ -1,5 +1,8 @@
 **Las tareas para cada HU estan en el detalle de cada HU, para acceder al detalle presionar sobre el ID de la HU**
 
+PHU = Puntos de historias de usuario
+
+
 | Id   | Nombre                                      | Descripción                                                              | PHU  |
 | ---- | ------------------------------------------- | ------------------------------------------------------------------------ | ---- |
 | [HU01](HU01) | Consultar catálogo de álbumes               | Como usuario visitante, quiero navegar el catálogo de álbumes para escoger los que más me interesan. |   3   |
