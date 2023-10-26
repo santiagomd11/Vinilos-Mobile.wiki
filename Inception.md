@@ -15,3 +15,16 @@
 ## Diseño UI
 
 Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1](https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1)
+
+## Restrospectiva 
+
+| Miembro del Equipo | Eliminar  | Agregar   | Mantener  | Mejorar   |
+|--------------------|-----------|-----------|-----------|-----------|
+| Tomas Rodriguez|           |           |           |           |
+| Camilo Cortez|           |           |           |           |
+| Steven Arevalo|           |           |           |           |
+| Victor Santiago Montaño           |           |           |           |
+
+**Acciones de mejora:**
+
+* 
