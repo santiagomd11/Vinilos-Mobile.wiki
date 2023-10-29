@@ -21,7 +21,7 @@ Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&n
 | Miembro del Equipo | Eliminar  | Agregar   | Mantener  | Mejorar   |
 |--------------------|-----------|-----------|-----------|-----------|
 | Tomas Rodriguez|           |           |           |           |
-| Camilo Cortez|           |           |           |           |
+| Camilo Cortez|           | Entregas parciales a lo largo de la semana | Comunicación efectiva, colaboración|  Actualizar el tablero con más frecuencia|
 | Steven Arevalo|           |           |           |           |
 | Victor Santiago Montaño           |           |           |           |
 
