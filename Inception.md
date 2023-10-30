@@ -27,4 +27,6 @@ Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&n
 
 **Acciones de mejora:**
 
-* 
+* Uso activo del tablero de github para el seguimiento de las tareas.
+* Reuniones y comunicacion efectiva por slack para el manejo de dependencias.
+* Tener avances parciales antes de la reunion semanal de revision de tareas.
