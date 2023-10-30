@@ -48,3 +48,32 @@ Victor - HU05, 06
 Cada integrante del equipo debe crear las subtasks y mocukps para las HUs asignadas. 
 
 Las PHUs serán asignados una vez se tenga las subtasks para cada HU y se determine la historia de usuario base. 
+
+## Acta Semana 3
+
+Los integrantes del grupo se comprometen a trabajar en sus tareas, las cuales fueron asignadas de la siguiente manera:  
+ 
+
+Tareas Camilo:  
+ 
+[Crear servicio para obtener el detalle del artista](https://github.com/santiagomd11/Vinilos-Mobile/issues/17) 
+
+[Pruebas para la consulta del detalle de un artista](https://github.com/santiagomd11/Vinilos-Mobile/issues/20) 
+
+Tareas Tomas:  
+
+[Hacer la imagen clickeable para redirigir a la vista del detalle de artista](https://github.com/santiagomd11/Vinilos-Mobile/issues/15) 
+
+[Pruebas para el listado de artistas](https://github.com/santiagomd11/Vinilos-Mobile/issues/16) 
+
+Tareas Steven:  
+
+[Crear la vista del front para el detalle añadiendo la imagen, la descripción](https://github.com/santiagomd11/Vinilos-Mobile/issues/18) 
+
+[Añadir botón para regresar al listado de artistas](https://github.com/santiagomd11/Vinilos-Mobile/issues/19) 
+
+Tareas Víctor:  
+
+[Crear servicio para obtener el listado de artistas](https://github.com/santiagomd11/Vinilos-Mobile/issues/13) 
+
+[Crear las vista para mostrar los artistas con su respectiva imagen e información](https://github.com/santiagomd11/Vinilos-Mobile/issues/14)
