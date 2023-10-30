@@ -23,7 +23,7 @@ Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&n
 | Tomas Rodriguez|           |           |           |           |
 | Camilo Cortez| Cambiar el horario de las reuniones| Entregas parciales a lo largo de la semana | Comunicación efectiva, colaboración|  Actualizar el tablero con más frecuencia|
 | Steven Arevalo| Tares que dependan mucho de otras asignadas a distintos miembros          |Más entregas parciales            |Buena comunicación y trabajo en equipo           |Asignación de tareas para no tener dependencias           |
-| Victor Santiago Montaño           |           |           |           |
+| Victor Santiago Montaño           | Entregas sobre el limite de tiempo | Mensaje de status sobre las tareas en slack          | Buen ambiente y colaboracion en equipo          | Manejo del tiempo |
 
 **Acciones de mejora:**
 
