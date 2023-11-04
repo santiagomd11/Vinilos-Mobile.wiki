@@ -51,8 +51,7 @@ Las PHUs serán asignados una vez se tenga las subtasks para cada HU y se determ
 
 ## Acta Semana 3
 
-Los integrantes del grupo se comprometen a trabajar en sus tareas, las cuales fueron asignadas de la siguiente manera:  
- 
+Los integrantes del grupo se comprometen a **trabajar en sus tareas**, las cuales fueron asignadas de la siguiente manera:  
 
 Tareas Camilo:  
  
@@ -77,3 +76,39 @@ Tareas Víctor:
 [Crear servicio para obtener el listado de artistas](https://github.com/santiagomd11/Vinilos-Mobile/issues/13) 
 
 [Crear las vista para mostrar los artistas con su respectiva imagen e información](https://github.com/santiagomd11/Vinilos-Mobile/issues/14)
+
+## Acta Semana 4
+
+Los integrantes del grupo se comprometen a **finalizar sus tareas** asignadas.
+
+Adicionalmente se acuerdan los siguientes items:
+* La documentación será realizada por todos los miembros del equipo, una vez la primera versión de la app esté finalizada. 
+* Buscar errores en la versión inicial de la app una vez esté finalizada. 
+
+Teniendo en cuenta las consideraciones mencionadas por los tutores en la entrega de retroalimentación.
+
+Tareas Camilo:  
+ 
+[Crear servicio para obtener el detalle del artista](https://github.com/santiagomd11/Vinilos-Mobile/issues/17) 
+
+[Pruebas para la consulta del detalle de un artista](https://github.com/santiagomd11/Vinilos-Mobile/issues/20) 
+
+Tareas Tomas:  
+
+[Hacer la imagen clickeable para redirigir a la vista del detalle de artista](https://github.com/santiagomd11/Vinilos-Mobile/issues/15) 
+
+[Pruebas para el listado de artistas](https://github.com/santiagomd11/Vinilos-Mobile/issues/16) 
+
+Tareas Steven:  
+
+[Crear la vista del front para el detalle añadiendo la imagen, la descripción](https://github.com/santiagomd11/Vinilos-Mobile/issues/18) 
+
+[Añadir botón para regresar al listado de artistas](https://github.com/santiagomd11/Vinilos-Mobile/issues/19) 
+
+Tareas Víctor:  
+
+[Crear servicio para obtener el listado de artistas](https://github.com/santiagomd11/Vinilos-Mobile/issues/13) 
+
+[Crear las vista para mostrar los artistas con su respectiva imagen e información](https://github.com/santiagomd11/Vinilos-Mobile/issues/14) 
+
+Despliegue del backend en heroku
