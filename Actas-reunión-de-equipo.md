@@ -86,6 +86,7 @@ Adicionalmente se acuerdan los siguientes items:
 * Buscar errores en la versión inicial de la app una vez esté finalizada. 
 
 Teniendo en cuenta las consideraciones mencionadas por los tutores en la entrega de retroalimentación.
+Se agrega una nueva tarea que no se había considerado y que se mencionó en la sesión sincrónica y corresponde al despliegue del backend en heroku
 
 Tareas Camilo:  
  
