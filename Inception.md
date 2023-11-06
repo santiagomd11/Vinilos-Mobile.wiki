@@ -16,6 +16,8 @@
 
 Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1](https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1)
 
+## Documento de arquitectura: 
+Enlace: [https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ETszYwi8btNJnbtt_1lUpbsBB5_V2_QD2qJdjDHoOWf9Bw?e=UG0eUX](https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ETszYwi8btNJnbtt_1lUpbsBB5_V2_QD2qJdjDHoOWf9Bw?e=UG0eUX)
 ## Restrospectiva 
 
 | Miembro del Equipo | Eliminar  | Agregar   | Mantener  | Mejorar   |
