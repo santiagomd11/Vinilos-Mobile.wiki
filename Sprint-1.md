@@ -13,3 +13,6 @@ Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&n
 
 ## Documento de arquitectura: 
 Enlace: [https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ETszYwi8btNJnbtt_1lUpbsBB5_V2_QD2qJdjDHoOWf9Bw?e=UG0eUX](https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ETszYwi8btNJnbtt_1lUpbsBB5_V2_QD2qJdjDHoOWf9Bw?e=UG0eUX)
+
+## Estrategia de pruebas:
+Enlace: [https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/Ed6YNfSTRx1MgnXXd6Q29dsBERcc8dRgDSHThdOsIg6a6w?e=jD6GLz](https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/Ed6YNfSTRx1MgnXXd6Q29dsBERcc8dRgDSHThdOsIg6a6w?e=jD6GLz)
