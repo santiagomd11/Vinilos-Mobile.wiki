@@ -116,7 +116,7 @@ Despliegue del backend en heroku
 
 ## Acta Semana 5
 
-Los integrantes del grupo se comprometen a trabajar en sus tareas enfocadas en el **sprint 2**, las cuales fueron asignadas de la siguiente manera: 
+Los integrantes del grupo se comprometen a **iniciar a trabajar** en sus tareas enfocadas en el **sprint 2**, las cuales fueron asignadas de la siguiente manera: 
 
 Tareas Camilo: 
 
