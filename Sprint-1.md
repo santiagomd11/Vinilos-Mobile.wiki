@@ -21,7 +21,7 @@ Enlace: [https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_e
 
 | Miembro del Equipo | Eliminar  | Agregar   | Mantener  | Mejorar   |
 |--------------------|-----------|-----------|-----------|-----------|
-| Tomas Rodriguez    |           |           |           |           |
+| Tomas Rodriguez    |           |           | Apoyo como equipo en las diferentes tareas |  Comunicación cuando hay tareas dependientes o funcionalidades similares que pueden chocar con el desarrollo del otro, como en el caso de los test  |
 | Camilo Cortez      |           |           |           |           |
 | Steven Arevalo     |           |           |           |           |
 | Victor Santiago Montaño |           |           |           |           |
