@@ -1,1 +1,19 @@
-Sprint 2
+## Historias de Usuario desarrolladas en el sprint 2
+
+| Id   | Nombre                                      | Descripción                                                              |
+| ---- | ------------------------------------------- | ------------------------------------------------------------------------ |
+| [HU01](HU01) | Consultar catálogo de álbumes               | Como usuario visitante, quiero navegar el catálogo de álbumes para escoger los que más me interesan. |
+| [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario visitante, quiero ver el detalle de un álbum para ampliar la información sobre él. |
+| [HU07](HU07) | Crear un álbum                               | Como coleccionista, quiero agregar un álbum al listado. |
+
+
+
+## Diseño UI
+
+Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1](https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1)
+
+## Documento de arquitectura: 
+Enlace: 
+
+## Estrategia de pruebas:
+Enlace: 
