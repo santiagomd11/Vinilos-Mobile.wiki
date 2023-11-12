@@ -16,3 +16,16 @@ Enlace: [https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_e
 
 ## Estrategia de pruebas:
 Enlace: [https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/Ed6YNfSTRx1MgnXXd6Q29dsBERcc8dRgDSHThdOsIg6a6w?e=Mbq5IY](https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/Ed6YNfSTRx1MgnXXd6Q29dsBERcc8dRgDSHThdOsIg6a6w?e=Mbq5IY)
+
+## Retrospectiva 
+
+| Miembro del Equipo | Eliminar  | Agregar   | Mantener  | Mejorar   |
+|--------------------|-----------|-----------|-----------|-----------|
+| Tomas Rodriguez    |           |           |           |           |
+| Camilo Cortez      |           |           |           |           |
+| Steven Arevalo     |           |           |           |           |
+| Victor Santiago Montaño |           |           |           |           |
+
+**Acciones de mejora:**
+
+* 
