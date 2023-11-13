@@ -28,4 +28,6 @@ Enlace: [https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_e
 
 **Acciones de mejora:**
 
-* 
+* Seguimiento continuo de las tareas.
+* PR con code review obligatorios antes del merge.
+* Priorizacion de las tareas que generan dependencia sobre otras.
