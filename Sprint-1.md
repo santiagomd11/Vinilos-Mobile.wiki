@@ -23,8 +23,8 @@ Enlace: [https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_e
 |--------------------|-----------|-----------|-----------|-----------|
 | Tomas Rodriguez    |           |           | Apoyo como equipo en las diferentes tareas |  Comunicación cuando hay tareas dependientes o funcionalidades similares que pueden chocar con el desarrollo del otro, como en el caso de los test  |
 | Camilo Cortez      | PR sin aprobacion| Separar historias en tareas independientes| Comunicación efectiva, trabajo en equipo | Avances dentro de la semana |
-| Steven Arevalo     |           |           |           |           |
-| Victor Santiago Montaño |           |           |           |           |
+| Steven Arevalo     |     PRs integrados sin code review      |           |     Buena comunicacion en equipo      |           |
+| Victor Santiago Montaño |           |           |   Colaboracion en equipo        |     Manejo del tiempo      |
 
 **Acciones de mejora:**
 
