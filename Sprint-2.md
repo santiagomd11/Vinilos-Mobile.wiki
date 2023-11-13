@@ -16,7 +16,7 @@ Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&n
 Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EUQZUzg1sOBClacWlXTgxwUBnHwtyWNwKuZM17QZ1CwfQg?e=hh7zdH
 
 ## Estrategia de pruebas:
-Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EaC4tkQqn7JHjJwLDCm3xnQBD4cAeukg1bVEyvS9qwXgPA
+Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EaC4tkQqn7JHjJwLDCm3xnQBD4cAeukg1bVEyvS9qwXgPA?e=djGsrq
 
 ## Resultados de las pruebas con lo desarrollado hasta el momento:
 
