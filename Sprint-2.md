@@ -18,6 +18,6 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 ## Estrategia de pruebas:
 Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EaC4tkQqn7JHjJwLDCm3xnQBD4cAeukg1bVEyvS9qwXgPA?e=djGsrq
 
-## Resultados de las pruebas con lo desarrollado hasta el momento:
+## Resultados de las pruebas con lo desarrollado hasta el momento del sprint 2:
 
 ![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/468bc4e1-4c49-475a-a740-de2482eaee1f)
