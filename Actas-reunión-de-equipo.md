@@ -150,3 +150,47 @@ Tareas Victor:
 [Crear servicio para obtener la información detallada de un álbum](https://github.com/santiagomd11/Vinilos-Mobile/issues/11) 
 
 Pruebas manuales exploratorias
+
+## Acta Semana 6:
+
+Los integrantes del grupo se comprometen **finalizar sus tareas** enfocadas en el sprint 2, las cuales fueron asignadas de la siguiente manera: 
+
+Tareas Camilo: 
+
+[Crear el model (lógica) para la creación de un álbum](https://github.com/santiagomd11/Vinilos-Mobile/issues/6) 
+
+[Crear el view para la creación de un álbum](https://github.com/santiagomd11/Vinilos-Mobile/issues/1) 
+
+
+Tareas Tomas: 
+
+[Pruebas e2e listado de albumes](https://github.com/santiagomd11/Vinilos-Mobile/issues/5) 
+
+[Pruebas en la creación de álbum](https://github.com/santiagomd11/Vinilos-Mobile/issues/7) 
+
+[Pruebas para la información detallada de un álbum](https://github.com/santiagomd11/Vinilos-Mobile/issues/12) 
+
+Documento de estrategia de pruebas 
+
+
+Tareas Steven: 
+
+[Crear la interfaz de usuario para el listado de álbumes](https://github.com/santiagomd11/Vinilos-Mobile/issues/3) 
+
+[Crear servicio para obtener el listado de álbumes](https://github.com/santiagomd11/Vinilos-Mobile/issues/4) 
+
+
+Tareas Victor: 
+
+[Crear las interfaz de usuario para el detalle de un álbum](https://github.com/santiagomd11/Vinilos-Mobile/issues/10) 
+
+[Crear servicio para obtener la información detallada de un álbum](https://github.com/santiagomd11/Vinilos-Mobile/issues/11) 
+
+Pruebas manuales exploratorias 
+
+
+Adicionalmente se agrega la siguiente actividad en la que todos los integrantes estarán participando
+ 
+Todos:  
+ 
+Mejoras en optimización y uso de recursos
