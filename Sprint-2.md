@@ -18,7 +18,7 @@ Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&n
 Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EUQZUzg1sOBClacWlXTgxwUBnHwtyWNwKuZM17QZ1CwfQg?e=hh7zdH
 
 ## Estrategia de pruebas:
-Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EaC4tkQqn7JHjJwLDCm3xnQBD4cAeukg1bVEyvS9qwXgPA?e=djGsrq
+Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ERxtMWN0_gRPpKtm6wTkDBMBN52fzIvIQ_2nkncWXemWPQ
 
 ## Resultados de las pruebas con lo desarrollado del sprint 2 e incluye las ya desarrolladas en el sprint 1:
 
