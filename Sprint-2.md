@@ -28,5 +28,13 @@ En la siguiente imagen se pueden observar que las pruebas en espresso se ejecuta
 
 ## Resultados del perfilamiento de la app
 
+- Características el dispositivo virtual utilizado para las pruebas
+
+![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/e05e9d0e-595d-43c9-af44-6a00dc0aa28e)
+
+- Pruebas de perfilamiento:
+
+En esta prueba se puede observar los puntos rojos que corresponde a la ejecución de cada una de las funcionalidades de la app móvil vinilos y los resultados arrojados son buenos, el consumo de CPU se mantiene inferior al 20%, y la RAM de 1500 MB asignados solo se está consumiendo menos de 128 MB, todo esto junto con los otros procesos que está corriendo el dispositivo a la vez. Estos resultados muestran que la app está en óptimas condiciones para no fallar en un dispositivo con recursos algo limitados.
+
 ![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/1e19181c-2a70-4065-bea2-2205ea60a1a8)
 
