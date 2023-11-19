@@ -26,3 +26,7 @@ En la siguiente imagen se pueden observar que las pruebas en espresso se ejecuta
 
 <img width="483" alt="pruebas espresso" src="https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/5d341825-898c-4d66-be40-317badeade30">
 
+## Resultados del perfilamiento de la app
+
+![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/1e19181c-2a70-4065-bea2-2205ea60a1a8)
+
