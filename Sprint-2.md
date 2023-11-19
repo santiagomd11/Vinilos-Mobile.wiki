@@ -20,4 +20,7 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 
 ## Resultados de las pruebas con lo desarrollado hasta el momento del sprint 2:
 
-![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/468bc4e1-4c49-475a-a740-de2482eaee1f)
+En la siguiente imagen se pueden observar lo de las pruebas en espresso que se ejecutan y pasan correctamente
+
+<img width="483" alt="pruebas espresso" src="https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/5d341825-898c-4d66-be40-317badeade30">
+
