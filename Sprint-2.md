@@ -46,3 +46,4 @@ En esta prueba se puede observar los puntos rojos que corresponde a la ejecució
 Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hacer buen uso sobre la memoria del dispositivo:
 
 - FileNotFoundException
+- RecyclerView
