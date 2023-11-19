@@ -20,7 +20,7 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 ## Estrategia de pruebas:
 Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EaC4tkQqn7JHjJwLDCm3xnQBD4cAeukg1bVEyvS9qwXgPA?e=djGsrq
 
-## Resultados de las pruebas con lo desarrollado hasta el momento del sprint 2 e incluye las ya desarrolladas en el sprint 1:
+## Resultados de las pruebas con lo desarrollado del sprint 2 e incluye las ya desarrolladas en el sprint 1:
 
 En la siguiente imagen se pueden observar lo de las pruebas en espresso que se ejecutan y pasan correctamente
 
