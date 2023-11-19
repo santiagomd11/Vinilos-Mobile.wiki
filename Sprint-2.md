@@ -1,6 +1,6 @@
 ## Historias de Usuario desarrolladas en el sprint 2
 
-**NOTA:** Las historias [HU03](https://github.com/santiagomd11/Vinilos-Mobile/wiki/HU03) y [HU04](https://github.com/santiagomd11/Vinilos-Mobile/wiki/HU04) ya fueron desarrolladas en el sprint 1 y su respectiva descripción la encontrará en esa sección.
+**NOTA:** Las historias [HU03](https://github.com/santiagomd11/Vinilos-Mobile/wiki/HU03) y [HU04](https://github.com/santiagomd11/Vinilos-Mobile/wiki/HU04) ya fueron desarrolladas en el sprint 1 y su respectiva descripción la encontrará en esa sección, aquí solo encontrará las del sprint 2
 
 | Id   | Nombre                                      | Descripción                                                              |
 | ---- | ------------------------------------------- | ------------------------------------------------------------------------ |
