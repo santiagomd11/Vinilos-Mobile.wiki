@@ -1,5 +1,7 @@
 ## Historias de Usuario desarrolladas en el sprint 2
 
+**NOTA:** Las historias [HU03](https://github.com/santiagomd11/Vinilos-Mobile/wiki/HU03) y [HU04](https://github.com/santiagomd11/Vinilos-Mobile/wiki/HU04) ya fueron desarrolladas en el sprint 1 y su respectiva descripción la encontrará en esa sección.
+
 | Id   | Nombre                                      | Descripción                                                              |
 | ---- | ------------------------------------------- | ------------------------------------------------------------------------ |
 | [HU01](HU01) | Consultar catálogo de álbumes               | Como usuario visitante, quiero navegar el catálogo de álbumes para escoger los que más me interesan. |
@@ -18,7 +20,7 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 ## Estrategia de pruebas:
 Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EaC4tkQqn7JHjJwLDCm3xnQBD4cAeukg1bVEyvS9qwXgPA?e=djGsrq
 
-## Resultados de las pruebas con lo desarrollado hasta el momento del sprint 2:
+## Resultados de las pruebas con lo desarrollado hasta el momento del sprint 2 e incluye las ya desarrolladas en el sprint 1:
 
 En la siguiente imagen se pueden observar lo de las pruebas en espresso que se ejecutan y pasan correctamente
 
