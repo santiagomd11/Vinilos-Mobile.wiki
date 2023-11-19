@@ -41,7 +41,7 @@ En esta prueba se puede observar los puntos rojos que corresponde a la ejecució
 ![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/1e19181c-2a70-4065-bea2-2205ea60a1a8)
 
 
-## Estrategias utilizadas para el uso de buenas práctica de memoria:
+## Estrategias utilizadas para el uso de buenas prácticas de memoria:
 
 Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hacer buen uso sobre la memoria del dispositivo:
 
