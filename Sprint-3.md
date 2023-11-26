@@ -7,3 +7,20 @@
 | [HU05](HU05) | Consultar listado de coleccionistas  | Como usuario visitante, quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante, quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
 | [HU08](HU08) | Asociar tracks con un álbum   | Como coleccionista, quiero agregar tracks a un álbum para actualizar el catálogo. |
+
+## Diseño UI
+
+Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1](https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1)
+
+
+## Documento de arquitectura: 
+Enlace: 
+
+
+## Estrategia de pruebas:
+Enlace: 
+
+
+## Resultados de las pruebas con lo desarrollado del sprint 3 que incluye las ya desarrolladas en el sprint 1 y 2:
+
+En la siguiente imagen se pueden observar que las pruebas en espresso se ejecutan y pasan correctamente
