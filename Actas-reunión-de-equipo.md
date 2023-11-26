@@ -194,3 +194,30 @@ Adicionalmente se agrega la siguiente actividad en la que todos los integrantes 
 Todos:  
  
 Mejoras en optimización y uso de recursos
+
+
+## Acta Semana 7:
+
+Los integrantes del grupo se comprometen a **iniciar a trabajar** en sus tareas enfocadas en el **sprint 3**, las cuales fueron asignadas de la siguiente manera:
+
+Tareas Camilo:
+
+[Crear model (lógica) para asociar tracks con album](https://github.com/santiagomd11/Vinilos-Mobile/issues/8)
+[Crear el view para asociar tracks con álbum](https://github.com/santiagomd11/Vinilos-Mobile/issues/2)
+
+Tareas Tomas:
+
+[Pruebas para el detalle del coleccionista](https://github.com/santiagomd11/Vinilos-Mobile/issues/26)
+[Pruebas para el listado de coleccionistas](https://github.com/santiagomd11/Vinilos-Mobile/issues/23)
+[Pruebas en asociar tracks con álbum](https://github.com/santiagomd11/Vinilos-Mobile/issues/9)
+Documento de estrategia de pruebas
+
+Tareas Steven:
+
+[Crear las vista del front para el listado de coleccionistas](https://github.com/santiagomd11/Vinilos-Mobile/issues/22)
+[Crear servicio para obtener el listado de coleccionista](https://github.com/santiagomd11/Vinilos-Mobile/issues/21)
+
+Tareas Victor:
+
+[Crear las vista del front para el detalle del coleccionista](https://github.com/santiagomd11/Vinilos-Mobile/issues/25)
+[Crear servicio para obtener el detalle de un coleccionista](https://github.com/santiagomd11/Vinilos-Mobile/issues/24)
