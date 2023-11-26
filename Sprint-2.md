@@ -51,3 +51,15 @@ Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hace
 **APK** 
 
 https://github.com/santiagomd11/Vinilos-Mobile/tree/release-sprint-2/app/release
+
+
+## Retrospectiva 
+
+| Miembro del Equipo | Eliminar  | Agregar   | Mantener  | Mejorar   |
+|--------------------|-----------|-----------|-----------|-----------|
+| Tomas Rodriguez    |           |           |           |           |
+| Camilo Cortez      |           |           |           |           |
+| Steven Arevalo     |           |           |           |           |
+| Victor Santiago Montaño |           |           |            |           |
+
+**Acciones de mejora:**
