@@ -18,7 +18,7 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 
 
 ## Estrategia de pruebas:
-Enlace: 
+Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ESqy-5XDvpZHlh8QI_JHKKsB5QYTgZV3HruLnxITaAuINA
 
 
 ## Resultados de las pruebas con lo desarrollado del sprint 3 que incluye las ya desarrolladas en el sprint 1 y 2:
