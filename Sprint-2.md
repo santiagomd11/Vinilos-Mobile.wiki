@@ -59,7 +59,7 @@ https://github.com/santiagomd11/Vinilos-Mobile/tree/release-sprint-2/app/release
 |--------------------|-----------|-----------|-----------|-----------|
 | Tomas Rodriguez    | Entregas sobre el día límite del sprint |  Revisión detallada de los entregables  | Comunicación con el equipo  |  Tener claros todos los nuevos criterios que aparecen en los nuevos sprints   |
 | Camilo Cortez      | Tareas dependientes de otras|           | Comunicación efectiva, trabajo en equipo| Entrega de los avances|
-| Steven Arevalo     |           |           |           |           |
-| Victor Santiago Montaño |           |           |            |           |
+| Steven Arevalo     |          |     Code reviews mas minuciosos   |           |           |
+| Victor Santiago Montaño |     Retrasos por dependencias      |           |      Buena comunicacion y trabajo en equipo  |           |
 
 **Acciones de mejora:**
