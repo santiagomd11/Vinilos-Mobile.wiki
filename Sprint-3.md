@@ -14,7 +14,7 @@ Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&n
 
 
 ## Documento de arquitectura: 
-Enlace: 
+Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EdxJs24WLMNJp38e09jRvtEBjHy0JGSWxBZXcabVkksaVA
 
 
 ## Estrategia de pruebas:
