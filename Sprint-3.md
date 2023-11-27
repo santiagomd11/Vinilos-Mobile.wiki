@@ -26,3 +26,7 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 En la siguiente imagen se pueden observar que las pruebas en espresso se ejecutan y pasan correctamente
 
 ![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/54f3c70e-6658-4d6f-a410-07967269133e)
+
+## APK
+
+https://github.com/santiagomd11/Vinilos-Mobile/blob/release-sprint-3-beta/app/release/app-release.apk
