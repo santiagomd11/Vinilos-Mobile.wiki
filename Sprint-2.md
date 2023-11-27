@@ -57,7 +57,7 @@ https://github.com/santiagomd11/Vinilos-Mobile/tree/release-sprint-2/app/release
 
 | Miembro del Equipo | Eliminar  | Agregar   | Mantener  | Mejorar   |
 |--------------------|-----------|-----------|-----------|-----------|
-| Tomas Rodriguez    |           |           |           |           |
+| Tomas Rodriguez    | Entregas sobre el día límite del sprint |  Revisión detallada de los entregables  | Comunicación con el equipo  |  Tener claros todos los nuevos criterios que aparecen en los nuevos sprints   |
 | Camilo Cortez      |           |           |           |           |
 | Steven Arevalo     |           |           |           |           |
 | Victor Santiago Montaño |           |           |            |           |
