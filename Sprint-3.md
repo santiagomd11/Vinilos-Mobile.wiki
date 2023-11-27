@@ -25,4 +25,4 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 
 En la siguiente imagen se pueden observar que las pruebas en espresso se ejecutan y pasan correctamente
 
-![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/dd62e34a-c7ab-4088-94a8-a9513f2c3253)
+![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/54f3c70e-6658-4d6f-a410-07967269133e)
