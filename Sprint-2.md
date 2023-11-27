@@ -9,6 +9,9 @@
 | [HU07](HU07) | Crear un álbum                               | Como coleccionista, quiero agregar un álbum al listado. |
 
 
+
+
+
 ## Diseño UI
 
 Enlace: [https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1](https://www.figma.com/file/Xz8yA4ApPuRPIrTHUFW80f/Vinilos?type=design&node-id=24%3A468&mode=design&t=mFO9sAlizLteC79Y-1)
@@ -63,3 +66,7 @@ https://github.com/santiagomd11/Vinilos-Mobile/tree/release-sprint-2/app/release
 | Victor Santiago Montaño |     Retrasos por dependencias      |           |      Buena comunicacion y trabajo en equipo  |           |
 
 **Acciones de mejora:**
+
+* Mejorar el manejo de dependecias y comunicarse con el compañero que esta generando la dependencia para mejorar el flujo de trabajo.
+
+* Revisar bien las actividades para que todos los entregables concidan con el resultafo esperado para el sprint.
