@@ -234,6 +234,7 @@ Tareas Victor:
 Los integrantes del grupo se comprometen a **finalizar** en sus tareas enfocadas en el **sprint 3**, las cuales fueron asignadas de la siguiente manera:
 
 Todos:
+
 Adicionar la internacionalización mediante i18n a todas las funcionalidades de la aplicación
 
 Tareas Camilo:
