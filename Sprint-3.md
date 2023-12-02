@@ -81,4 +81,10 @@ Sugerencias de la herramienta para corregir este problema de accesibilidad
 
 ![2023-12-02 at 09 23 46](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/233f53e0-19c8-4825-9021-b744a6f628c2)
 
+Por último, en cuanto a los mensajes mostrados en los cards cuando el registro es exitoso o cuando es mostrada alguna validación mediante esta forma, le herramienta no realizó sugerencias, por lo tanto estos cards cubren el 100% de los criterios de accesibilidad.
+
+![2023-12-02 at 09 23 46 (2)](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/579f7652-75ff-406f-89e5-4bad7c4d45b8)
+
+![2023-12-02 at 09 23 46 (1)](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/0bf223ff-e257-4981-a69e-e048a1345452)
+
 
