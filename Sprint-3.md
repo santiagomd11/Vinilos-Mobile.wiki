@@ -25,6 +25,9 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 ## Estrategia de pruebas:
 Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ESqy-5XDvpZHlh8QI_JHKKsB5QYTgZV3HruLnxITaAuINA
 
+## APK
+
+https://github.com/santiagomd11/Vinilos-Mobile/blob/release-sprint-3-beta/app/release/app-release.apk
 
 ## Resultados de las pruebas con lo desarrollado del sprint 1, 2 y 3:
 
@@ -56,6 +59,4 @@ Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hace
 
 ## Reporte de análisis de accesibilidad
 
-## APK
 
-https://github.com/santiagomd11/Vinilos-Mobile/blob/release-sprint-3-beta/app/release/app-release.apk
