@@ -9,4 +9,4 @@
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
 * [Micro-Optimizaciones-Lint.](Micro-Optimizaciones-Lint.)
-* [Micro-Optimizaciones-Lint Sprin-3.](Micro-Optimizaciones-Lint-sprint-3)
+* [Micro-Optimizaciones-Lint Sprint-3.](Micro-Optimizaciones-Lint-sprint-3)
