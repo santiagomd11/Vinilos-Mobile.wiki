@@ -40,6 +40,9 @@ En la siguiente imagen se pueden observar que las 25 pruebas en espresso se ejec
 
 - Pruebas de perfilamiento:
 
+![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/9b09abd6-de87-4921-aae7-3c163446e5d5)
+
+
 ## Estrategias utilizadas para el uso de buenas prácticas de memoria:
 
 Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hacer buen uso sobre la memoria del dispositivo y que también se tuvieron en cuenta en el desarrollo del sprint 3:
