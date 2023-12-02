@@ -62,6 +62,12 @@ Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hace
 - FileNotFoundException
 - RecyclerView
 
+## Prácticas de accesibilidad implementadas:
+
+Se implementó la descripción en los botones y campos para garantizar la accesibilidad de la aplicación a personas con discapacidad visual
+
+![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/f90aa339-b06d-4830-80a8-789cf0d56fd7)
+
 ## Reporte de análisis de accesibilidad
 
 Es realizada la prueba de accesibilidad con la app de "Test de accesibilidad" y en total encontró 39 sugerencias relacionados a problemas de accesibilidad categorizados como se puede observar a continuación:
