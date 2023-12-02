@@ -32,6 +32,7 @@ En la siguiente imagen se pueden observar que las 25 pruebas en espresso se ejec
 
 ![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/c24d9f31-b2a3-4ec9-8f3e-5c753ce84061)
 
+## Resultados del perfilamiento de la app
 
 ## APK
 
