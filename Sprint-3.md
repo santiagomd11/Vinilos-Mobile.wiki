@@ -42,7 +42,7 @@ En la siguiente imagen se puede observar que las 25 pruebas en espresso se ejecu
 
 En esta prueba de perfilamiento realizada durante 1 hora y 8 minutos se puede observar el cumplimiento del objetivo propuesto en la estrategia de pruebas de no superar el 60% del consumo con la aplicación ejecutándose en el dispositivo móvil y accionando sobre las funcionalidades desarrolladas en el sprint 3. Los puntos rojos que corresponde a la ejecución de cada una de las funcionalidades de la app móvil vinilos demostraron que los resultados arrojados son bastante favorables, el consumo de CPU se mantiene inferior al 40%, y la RAM de 1500 MB asignados solo se está consumiendo menos de 128 MB y el consumo de energía es liviano, todo esto junto con los otros procesos que está corriendo el dispositivo a la vez. Estos resultados muestran que la app está en óptimas condiciones para no fallar en un dispositivo con recursos algo limitados. Destacando el uso de optimizaciones dentro de la app y de buenas prácticas de memoria como el RecyclerView.
 
-Con lo anterior se puede concluir que la aplicación móvil desarrollada cumple satisfactoriamente con el buen desempeño que debe tener una aplicación.
+Con lo anterior se puede concluir que la aplicación móvil desarrollada cumple satisfactoriamente con el buen desempeño que debe tener una aplicación. Adicionalmente al ejecutarse una segunda prueba de perfilamiento con todas las funcionalidades de la app, se tuvo una combinación de los resultados mostrados acá, junto con los del sprint 2, el cual sigue cumpliendo la no superación del 60% del consumo.
 
 ![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/9b09abd6-de87-4921-aae7-3c163446e5d5)
 
