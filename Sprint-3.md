@@ -47,6 +47,8 @@ Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hace
 - FileNotFoundException
 - RecyclerView
 
+## Reporte de análisis de accesibilidad
+
 ## APK
 
 https://github.com/santiagomd11/Vinilos-Mobile/blob/release-sprint-3-beta/app/release/app-release.apk
