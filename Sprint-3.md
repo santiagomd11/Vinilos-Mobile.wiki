@@ -59,4 +59,26 @@ Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hace
 
 ## Reporte de análisis de accesibilidad
 
+Es realizada la prueba de accesibilidad con la app de "Test de accesibilidad" y en total encontró 39 sugerencias relacionados a problemas de accesibilidad categorizados como se puede observar a continuación:
+
+![4e7d9749-90ff-4d46-9c15-b2881091c6a0](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/4e01f1a5-410f-4ecf-bd4a-4822b59901d2)
+
+Con lo anterior se pone en evidencia que las sugerencias de accesibilidad en su mayoría son de contrastes de los colores tanto en imagen como en los textos y lo de la ubicación de los elementos dentro de algunas vistas, las cuales en su layout tienen un espacio definido que se dispersa de lo realmente mostrado, haciendo que la herramienta sugiera ciertas confirguraciones de código para evitar que en otras pantallas esto sea un problema.
+
+- Problemas con los contrastes: Presentes en todas las barras superiores (tool bar) donde se muestra un fondo púrpura y una letra blanca
+
+![79b07032-5103-423d-85db-bab79b5429ec](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/cee8dc27-f280-4d72-826c-681ed37eb842)
+
+Sugerencias de la herramienta para corregir este problema de accesibilidad
+
+![imagen](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/899fa378-803b-4f3f-8783-bfe3ed6503aa)
+
+- Problemas en el tamaño de los elementos dentro del layout: Aunque la vista se muestra correctamente en la dimensión de la pantalla del dispositivo donde se realizó la pruebe, puede que en otros tamaños de pantalla el resultado no sea el deseado, dado que las dimensiones de los elementos están por fuera de las definidas, permitiendo un comportamiento dinámicamente no controlado.
+
+![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/5b323f3c-a6be-482b-b816-5fd342cee528)
+
+- Problemas de desorganización de elementos por mensajes de advertencia:
+
+![2023-12-02 at 09 23 46](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/233f53e0-19c8-4825-9021-b744a6f628c2)
+
 
