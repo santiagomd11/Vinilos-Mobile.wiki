@@ -2,6 +2,11 @@
 
 **NOTA:** Las historias [HU03](https://github.com/santiagomd11/Vinilos-Mobile/wiki/HU03) y [HU04](https://github.com/santiagomd11/Vinilos-Mobile/wiki/HU04) ya fueron desarrolladas en el [sprint 1](Sprint-1) y las [HU01](HU01), [HU02](HU02) y [HU07](HU07) en el [sprint 2](Sprint-2) las cuales encontrará su respectiva descripción en cada una de las secciones indicadas, aquí solo encontrará las del sprint 3
 
+En resumen se desarrollaron un **total** de **8 historias de usuario**, repartidas de la siguiente manera:
+* Sprint 1: 2 historias de usuario
+* Sprint 2: 3 historias de usuario
+* Sprint 3: 3 historias de usuario
+
 | Id   | Nombre                                      | Descripción                                                              |
 | ---- | ------------------------------------------- | ------------------------------------------------------------------------ |
 | [HU05](HU05) | Consultar listado de coleccionistas  | Como usuario visitante, quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |
