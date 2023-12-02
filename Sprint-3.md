@@ -34,6 +34,19 @@ En la siguiente imagen se pueden observar que las 25 pruebas en espresso se ejec
 
 ## Resultados del perfilamiento de la app
 
+- Características el dispositivo virtual utilizado para las pruebas
+
+![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/e05e9d0e-595d-43c9-af44-6a00dc0aa28e)
+
+- Pruebas de perfilamiento:
+
+## Estrategias utilizadas para el uso de buenas prácticas de memoria:
+
+Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hacer buen uso sobre la memoria del dispositivo y que también se tuvieron en cuenta en el desarrollo del sprint 3:
+
+- FileNotFoundException
+- RecyclerView
+
 ## APK
 
 https://github.com/santiagomd11/Vinilos-Mobile/blob/release-sprint-3-beta/app/release/app-release.apk
