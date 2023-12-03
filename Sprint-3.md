@@ -25,7 +25,7 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 ## Estrategia de pruebas:
 Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ESqy-5XDvpZHlh8QI_JHKKsB5QYTgZV3HruLnxITaAuINA
 
-## Burdown chart 
+## Burndown chart 
 
 ![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/76823894/a4af451f-dada-4540-be45-a7c67a797778)
 
