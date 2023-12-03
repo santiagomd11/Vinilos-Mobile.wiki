@@ -62,6 +62,13 @@ Las siguientes fueron las estrategias usadas en la app vinilo con el fin de hace
 - FileNotFoundException
 - RecyclerView
 
+## Buenas prácticas para evitar ANRs:
+
+Para evitar ANRs se implementaron coroutines dentro de las funcionalidades
+
+![image](https://github.com/santiagomd11/Vinilos-Mobile/assets/123957494/646cb958-a7ea-4db8-ab0d-83ada6d1c89a)
+
+
 ## Prácticas de accesibilidad implementadas:
 
 Se implementó la descripción en los botones y campos para garantizar la accesibilidad de la aplicación a personas con discapacidad visual
