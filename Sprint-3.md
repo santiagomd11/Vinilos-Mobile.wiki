@@ -32,7 +32,7 @@ Enlace: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_ed
 
 ## APK
 
-https://github.com/santiagomd11/Vinilos-Mobile/blob/release-sprint-3-beta/app/release/app-release.apk
+https://github.com/santiagomd11/Vinilos-Mobile/blob/release-sprint-3/app/release/app-release.apk
 
 ## Resultados de las pruebas con lo desarrollado del sprint 1, 2 y 3:
 
